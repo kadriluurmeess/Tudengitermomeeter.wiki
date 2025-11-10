@@ -27,10 +27,6 @@ Tartu Tudengi Vibe Checker on interaktiivne veebileht, mis võimaldab tudengitel
 1. `main` - Põhiharu heleda teemaga
 2. `dark-theme` - Alternatiivne tume teema
 
-## Arendusreeglid
-1. Kõik muudatused tehakse läbi pull request'ide
-2. Koodi ülevaatus on kohustuslik enne merge'imist
-3. Järgime semantilist versioneerimist
 
 ## Arendusplaan
 - [x] Põhirakenduse loomine
@@ -40,12 +36,3 @@ Tartu Tudengi Vibe Checker on interaktiivne veebileht, mis võimaldab tudengitel
 - [ ] Animatsioonide lisamine
 - [ ] Statistika parandamine
 - [ ] Tulemuste jagamise funktsionaalsus
-
-## Projekti Seadistamine
-1. Klooni repositoorium
-2. Ava `index.html` veebilehitsejas
-3. Arendamiseks soovitame kasutada Visual Studio Code'i
-
-## Meeskond
-- Tudengid, kes soovivad panustada humoorikat sisu
-- Arendajad, kes aitavad projekti täiustada
