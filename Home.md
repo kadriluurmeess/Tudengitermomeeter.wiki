@@ -31,11 +31,10 @@ Tartu Tudengi Vibe Checker on interaktiivne veebileht, mis võimaldab tudengitel
 ## Arendusplaan
 - [x] Põhirakenduse loomine
 - [x] Tumeda teema lisamine
-- [ ] Kujundus ilusamaks
-- [ ] Küsimused paremaks
-- [ ] Animatsioonide lisamine
-- [ ] Statistika parandamine
-- [ ] Tulemuste jagamise funktsionaalsus
+- [x] Kujundus ilusamaks
+- [x] Küsimused paremaks
+- [x] Animatsioonide lisamine
+- [x] Statistika parandamine
 
 ## Käitumisnormid
 Kõik endiselt kehtivad. Täidetakse korralikult.
